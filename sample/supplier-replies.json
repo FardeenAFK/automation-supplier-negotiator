@@ -1,0 +1,23 @@
+{
+  "note": "Demo only. This file stands in for real people replying: each supplier's lowest acceptable price and the lever it values most.",
+  "lever_worth_percent_per_unit": {"faster_payment": 0.12, "longer_contract": 0.25, "volume_commitment": 0.025},
+  "second_lever_counts_for": 0.5,
+  "suppliers": {
+    "Alder & Finch Packaging": {"lowest_price": 17.10, "values_most": "faster_payment"},
+    "Brightwell Cleaning Supplies": {"lowest_price": 9.36, "values_most": "faster_payment", "also_values": "longer_contract"},
+    "Corvid Print": {"lowest_price": 21.94, "values_most": "longer_contract"},
+    "Dunmore Workwear": {"lowest_price": 11.03, "values_most": "volume_commitment"},
+    "Eastlake Lighting": {"lowest_price": 6.07, "values_most": "none"},
+    "Fennick Trolley Co": {"lowest_price": 141.00, "values_most": "longer_contract"},
+    "Garrow Pest Control": {"lowest_price": 318.00, "values_most": "none"},
+    "Hollin Refrigeration Parts": {"lowest_price": 33.10, "values_most": "faster_payment"},
+    "Ivel Paper": {"lowest_price": 27.76, "values_most": "faster_payment"},
+    "Jessop Signage": {"lowest_price": 47.95, "values_most": "longer_contract", "also_values": "volume_commitment"},
+    "Kestrel Batteries": {"lowest_price": 18.39, "values_most": "faster_payment", "also_values": "volume_commitment"},
+    "Larkfield Waste Services": {"lowest_price": 81.50, "values_most": "longer_contract"},
+    "Marlow Scales & Weighing": {"lowest_price": 115.90, "values_most": "none"},
+    "Norcott Security Tags": {"lowest_price": 14.20, "values_most": "volume_commitment"},
+    "Oakhurst Janitorial": {"lowest_price": 16.14, "values_most": "faster_payment"},
+    "Penrose Pallets": {"lowest_price": 8.50, "values_most": "volume_commitment", "also_values": "faster_payment"}
+  }
+}

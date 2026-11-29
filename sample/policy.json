@@ -1,0 +1,15 @@
+{
+  "buyer": "Northgate Stores",
+  "buyer_email": "purchasing@example.com",
+  "currency": "$",
+  "target_saving_percent": 3,
+  "opening_extra_percent": 3,
+  "max_rounds": 4,
+  "high_importance_always_to_a_person": true,
+  "shortest_payment_days": 10,
+  "levers": {
+    "faster_payment": {"unit": "days sooner", "most_you_may_concede": 20, "cost_percent_of_annual_spend_per_unit": 0.02},
+    "longer_contract": {"unit": "extra months", "most_you_may_concede": 12, "cost_percent_of_annual_spend_per_unit": 0.05},
+    "volume_commitment": {"unit": "percent of volume guaranteed", "most_you_may_concede": 80, "cost_percent_of_annual_spend_per_unit": 0.005}
+  }
+}

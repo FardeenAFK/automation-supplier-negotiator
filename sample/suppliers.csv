@@ -1,0 +1,17 @@
+supplier,item,current_price,annual_volume,payment_days,contract_months_left,importance,contact_email
+Alder & Finch Packaging,Pallet wrap roll,18.40,12000,45,8,low,sales@alderfinch.example.com
+Brightwell Cleaning Supplies,Floor cleaner 5 litre,9.80,30000,60,5,medium,accounts@brightwell.example.com
+Corvid Print,Till roll box of 20,22.50,8000,30,10,low,orders@corvidprint.example.com
+Dunmore Workwear,Staff polo shirt,11.20,15000,30,14,medium,trade@dunmore.example.com
+Eastlake Lighting,LED tube 1500 mm,6.40,22000,45,6,low,hello@eastlake.example.com
+Fennick Trolley Co,Shopping trolley 180 litre,148.00,900,60,18,high,contracts@fennick.example.com
+Garrow Pest Control,Monthly site visit,310.00,480,30,9,medium,office@garrow.example.com
+Hollin Refrigeration Parts,Chiller door seal,34.00,2600,45,12,high,parts@hollin.example.com
+Ivel Paper,Copier paper box,27.90,6500,30,7,low,sales@ivelpaper.example.com
+Jessop Signage,Aisle sign panel,48.00,3000,60,4,low,studio@jessop.example.com
+Kestrel Batteries,Scanner battery pack,19.00,5000,45,11,medium,b2b@kestrel.example.com
+Larkfield Waste Services,Cardboard baler collection,85.00,1200,30,3,medium,service@larkfield.example.com
+Marlow Scales & Weighing,Scale calibration visit,120.00,350,30,6,low,bookings@marlowscales.example.com
+Norcott Security Tags,Security tag pack of 500,14.60,9000,60,10,high,key.accounts@norcott.example.com
+Oakhurst Janitorial,Paper towel case,16.30,14000,14,12,low,orders@oakhurst.example.com
+Penrose Pallets,Timber pallet,9.10,26000,45,9,medium,yard@penrose.example.com
